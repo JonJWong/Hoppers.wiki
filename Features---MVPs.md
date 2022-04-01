@@ -20,14 +20,18 @@ Core :
       - thread id
       - and the contents of the comment
 
-bonus:
+### Public events
+
+Will be shown on splash page, maybe with a map for each of them to show the route that is going
+  - Join on a click of a button, and link will be made.
+    - button might be part of a form, with just submit that takes the clicker's ID and attaches that to the participant list
+
+#
+## Bonus:
   - events can be public/private
 
-### public events
-
-
-### private events
+### Private events
 
 If the event is private
   - owners can invite other users to the event
-    - invitees can accept/deny requests
+    - invitees can accept/deny requests via inbox

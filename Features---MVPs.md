@@ -51,4 +51,3 @@ If we can get the API to draw lines
 
 We would allow a group chat between all of the participants in an event before/after the event
   - During the event, websocket is disabled? (mega bonus)
-  - 

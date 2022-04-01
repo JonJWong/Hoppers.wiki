@@ -32,7 +32,7 @@ Will be shown on splash page, maybe with a map for each of them to show the rout
   
 
 #
-## Bonus:
+# Bonus:
   - events can be public/private
 
 ### Private events

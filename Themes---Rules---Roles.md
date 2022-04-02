@@ -6,7 +6,7 @@
     - Flex
 
   - Nick:
-    - In charge of theme/aesthetic
+    - Maps API / Frontend state shape
     - Front-end where applicable
 
   - Cody:

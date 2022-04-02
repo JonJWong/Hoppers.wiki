@@ -8,10 +8,25 @@
   - Just get something on the screen, maybe set out the layout for the homepage
     - Once a general layout is achieved, we can start looking into the order of components
 
-3)
+3) User Auth
+  - After we can get something displayed, we can get forms up and running
+    - This will allow us to implement the user auth cycle
+    - Backend user auth will be pretty straightforward
+  - We'll also be bootstrapping the user to the window to maintain login and session
 
-4)
+4) Build Events
+  - We'll start by just making post requests, that will generate objects of the desired shape
+    - With that shape we'll start implementing the crucial components first
+      - Event index, to show all events, and then maybe an event show page
+    - Add map here and refer to step 5
 
-5)
+5) Map Integration
+  - Display map on event page, event form will have user input coordinates that get set to map center
+  - After the map is set, there will be options to add or remove POIs
+    - This will manifest in forms, there will be coordinates
+      - We can allow users to click on the map to establish a point, and that can be labeled
+      - This is just in case the POI is not available on places, such as just hanging out in an area in the park
+    - With the places API, users can select the center of a search, where 20 markers (default) will appear
+      - 
 
 6)

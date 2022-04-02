@@ -27,6 +27,12 @@
       - We can allow users to click on the map to establish a point, and that can be labeled
       - This is just in case the POI is not available on places, such as just hanging out in an area in the park
     - With the places API, users can select the center of a search, where 20 markers (default) will appear
-      - 
+      - The user can select marker to add to POI list, via `onClick` listener (pushes coords and info to POI list)
+      - This could be changed so that the user will select from a list instead, could be implemented in it's own component
+        - POIs would be passed in as props
+      - POI list exists in backend, response would return that added POI, to be added to redux state under the appropriate event
 
-6)
+6) Comments / Posts / User to user interaction
+  - On the main event page, there can be threads where users will interact with each other
+    - These threads can be replied to by participants of the event
+  - Auto-gen post-event thread once the event has been completed

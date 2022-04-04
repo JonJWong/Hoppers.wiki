@@ -1,11 +1,12 @@
-# MANDATORY:
-  
 ## Demo user creds:
   - username: coolguy123
   - email: verycoolemail@mail.com
   - password: hoppers123
 
-# After that stuff:
+# To-Do:
+
+## User Auth
+Add demo login buttons to user auth sections where appropriate.
 
 ## Frontend / Event page
 Event page fetches all events from DB, displays them

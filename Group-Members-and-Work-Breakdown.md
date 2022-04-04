@@ -28,7 +28,7 @@ Day 1:
   - Kevin: Fix up Login/Signup forms, work on backend routes for creating/updating events
 
 Day 2:
-  - Jon:
+  - Jon: 
   - Nick:
   - Cody:
   - Kevin:

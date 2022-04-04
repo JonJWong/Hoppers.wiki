@@ -10,7 +10,7 @@
 
 Creating Events
 
-  - Users should be able to share their event if desired
+  - Users should be able to create events, and if they like, make them private (bonus)
   - On the event page, there will be a threads/comments section where users can interact
     - Users can reply to certain conversation threads, and within those threads will be tracked responses
 

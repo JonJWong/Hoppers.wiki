@@ -1,6 +1,6 @@
 # Roles
 
-  - Jonathan: The Great Chairman
+  - Jon: The Great Chairman
     - Coordinating workflow, designating/delegating responsibilities
     - Maps API / Frontend state shape
     - Flex
@@ -28,25 +28,25 @@ Day 1:
   - Kevin: Fix up Login/Signup forms, work on backend routes for creating/updating events
 
 Day 2:
-  - Jon
-  - Nick
-  - Cody
-  - Kevin
+  - Jon:
+  - Nick:
+  - Cody:
+  - Kevin:
 
 Day 3:
-  - Jon
-  - Nick
-  - Cody
-  - Kevin
+  - Jon:
+  - Nick:
+  - Cody:
+  - Kevin:
 
 Day 4:
-  - Jon
-  - Nick
-  - Cody
-  - Kevin
+  - Jon:
+  - Nick:
+  - Cody:
+  - Kevin:
 
 Day 5:
-  - Jon
-  - Nick
-  - Cody
-  - Kevin
+  - Jon:
+  - Nick:
+  - Cody:
+  - Kevin:

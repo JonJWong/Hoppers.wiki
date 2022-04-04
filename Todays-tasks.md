@@ -30,4 +30,4 @@ GIT RULES:
 Make a branch when you're working.
 PLEASE DO NOT PUSH WITHOUT TELLING US. DO NOT TOUCH MAIN.
 All merges need to be approved via pull request.
-If you can, squash your commits (super bonus).
+If you can, squash your commits.

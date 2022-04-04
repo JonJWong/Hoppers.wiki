@@ -1,17 +1,17 @@
-MANDATORY:
+# MANDATORY:
   
-Demo user creds:
+## Demo user creds:
   - username: coolguy123
   - email: verycoolemail@mail.com
   - password: hoppers123
 
-After that stuff:
+# After that stuff:
 
-Frontend / Event page
+## Frontend / Event page
   - Create and Delete
   - Map container, ability to add markers, and having those markers be accessed within the component (benchBNB)
 
-Backend / Functionality:
+## Backend / Functionality:
   - Event schema, event validations
     - Event schema must have comments, users, threads, and event info
     - Some will be references, some will contain raw info
@@ -22,7 +22,7 @@ Backend / Functionality:
     - Once we finish the frontend functionality with markers and routes, we can add in
       - PATCH
 
-GIT RULES:
+## GIT RULES:
 
 Make a branch when you're working.
 

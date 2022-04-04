@@ -11,7 +11,8 @@
 Event page fetches all events from DB, displays them
   - Does not create or delete yet
 
-Map container is busted
+Map container is busted and we can't figure out why. Something to do with the script tag.
+  - For some reason google is undefined even though the map shows up, have to figure out what is wrong with including the api in the files.
 
 ## Backend / Functionality:
 Apply POI validations for events

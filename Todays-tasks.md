@@ -22,12 +22,14 @@ Backend / Functionality:
     - Once we finish the frontend functionality with markers and routes, we can add in
       - PATCH
 
-Super reach goals
-  - styling
-
 GIT RULES:
 
 Make a branch when you're working.
+
 PLEASE DO NOT PUSH WITHOUT TELLING US. DO NOT TOUCH MAIN.
+
 All merges need to be approved via pull request.
+
 If you can, squash your commits.
+
+If you work after hours, submit a pull request and wait for the entire team to see the changes.

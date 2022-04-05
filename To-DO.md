@@ -6,12 +6,14 @@
 # To-Do:
 
 ## Frontend / Event page
-Event page fetches all events from DB, displays them
-  - Does not create or delete yet
+  - Key encryption
+  - Event Forms, create/update/destroy
+  - User account modals
+  - Markers on map
 
 ## Backend / Functionality:
-Apply POI validations for events
-  - PATCH route for events
+  - comments routes and validations
+  - making sure events stuff is clean before we get to it on frontend
 
 ## GIT RULES:
 

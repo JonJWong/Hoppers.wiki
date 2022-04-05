@@ -47,7 +47,7 @@ __We will all work on user-auth and the framework of the site together, to build
   - Kevin: Help Cody with refactoring backend
     - Mainly in the files he wrote, adjusting for private events
 
-### Day 5
+### Day 5?
   - Jon: Double check all MVPs are complete, make sure everything is relevant and no extra features
   - Nick: Finish inbox and help with css
   - Cody: Make sure error handling is correct for all backend components

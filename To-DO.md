@@ -8,12 +8,11 @@
 ## Frontend / Event page
   - Key encryption
   - Event Forms, create/update/destroy
-  - User account modals
-  - Markers on map
+  - Map to form or Form to map POI coordinate passing
 
 ## Backend / Functionality:
-  - comments routes and validations
   - making sure events stuff is clean before we get to it on frontend
+  - Double check to make sure validations don't get in the way of submitting forms (false negatives)
 
 ## GIT RULES:
 

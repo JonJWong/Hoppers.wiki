@@ -8,11 +8,9 @@
 ## Frontend / Event page
   - Key encryption
   - Event Forms, create/update/destroy
-  - Map to form or Form to map POI coordinate passing
 
 ## Backend / Functionality:
-  - making sure events stuff is clean before we get to it on frontend
-  - Double check to make sure validations don't get in the way of submitting forms (false negatives)
+  - TBD
 
 ## GIT RULES:
 

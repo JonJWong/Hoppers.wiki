@@ -8,8 +8,7 @@
 ## Frontend / Event page
   - Key encryption
   - Event Forms
-    - this.current does not adjust properly when deleting markers
-      - either edit the form to show this.current as the POIs, or fix markers
+    - Fix polyline on create form
 
 ## Backend / Functionality:
   - Inbox

@@ -15,7 +15,7 @@
   - Inbox
   - Private event option
   - Inbox messages
-  - Event date validations or something
+  - enforce UTC on validations OR enforce UTC on form
 
 ## GIT RULES:
 

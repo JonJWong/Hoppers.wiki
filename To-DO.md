@@ -11,10 +11,7 @@
     - this.current does not adjust properly when deleting markers
       - either edit the form to show this.current as the POIs, or fix markers
 
-- Inbox in modal
 - New button on Profile to Show inbox
-- InboxContainer
-- Grey line in profile between categories
 
 ## Backend / Functionality:
   - TBD

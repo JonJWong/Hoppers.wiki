@@ -10,8 +10,6 @@
   - Event Forms, create/update/destroy
     - this.current does not adjust properly when deleting markers
       - either edit the form to show this.current as the POIs, or fix markers
-    - Start time and end time do not pre-fill properly
-      - Slicing does not seem like a good fix
 
 ## Backend / Functionality:
   - TBD

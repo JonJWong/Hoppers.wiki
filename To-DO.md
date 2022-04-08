@@ -7,14 +7,14 @@
 
 ## Frontend / Event page
   - Key encryption
-  - Event Forms, create/update/destroy
+  - Event Forms
     - this.current does not adjust properly when deleting markers
       - either edit the form to show this.current as the POIs, or fix markers
 
-- New button on Profile to Show inbox
-
 ## Backend / Functionality:
-  - TBD
+  - Inbox
+  - Private event option
+  - Inbox messages
 
 ## GIT RULES:
 

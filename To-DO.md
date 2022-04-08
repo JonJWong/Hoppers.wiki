@@ -15,6 +15,7 @@
   - Inbox
   - Private event option
   - Inbox messages
+  - Event date validations or something
 
 ## GIT RULES:
 

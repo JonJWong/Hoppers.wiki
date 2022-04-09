@@ -1,8 +1,3 @@
-## Demo user creds:
-  - username: coolguy123
-  - email: verycoolemail@mail.com
-  - password: hoppers123
-
 # To-Do:
 
 ## Frontend / Event page

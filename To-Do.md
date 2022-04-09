@@ -1,5 +1,3 @@
-# To-Do:
-
 ## Frontend / Event page
   - Inbox receives user messages `( dispatch an action to fetch the user )` new action new thunk `(sessionApiReducer => RECEIVE_USER)`
   - Only render event in profile if user is an attendee, or owner of private event

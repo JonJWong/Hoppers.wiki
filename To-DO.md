@@ -6,12 +6,10 @@
 # To-Do:
 
 ## Frontend / Event page
-  - Key encryption
+
 
 ## Backend / Functionality:
-  - Inbox
-  - Private event option
-  - Inbox messages
+
 
 ## GIT RULES:
 

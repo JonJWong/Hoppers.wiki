@@ -7,14 +7,11 @@
 
 ## Frontend / Event page
   - Key encryption
-  - Event Forms
-    - Fix polyline on create form
 
 ## Backend / Functionality:
   - Inbox
   - Private event option
   - Inbox messages
-  - enforce UTC on validations OR enforce UTC on form
 
 ## GIT RULES:
 
